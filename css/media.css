@@ -1,0 +1,211 @@
+/* ^ desktop first approach: from large to small */
+/* ^ bootstrap breakpoints: 1200px => 992px => 768px => 576px */
+.container {
+  width: 100%;
+}
+
+@media screen and (min-width: 576px) {
+  .home .image {
+    width: 85%;
+  }
+
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    width: 80%;
+  }
+
+  .home .image {
+    width: 80%;
+  }
+
+  .chefs .item-row .item {
+    width: 48%;
+  }
+
+.photos {  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: repeat( 23 , 1fr);
+
+  grid-template-areas:
+    "pizza beef"
+    "pizza beef"
+    "pizza beef"
+    "pizza beef"
+    "burger beef"
+    "burger beef"
+    "burger beef"
+    "burger beef"
+    "pizza-slices beef"
+    "pizza-slices beef"
+    "pizza-slices crispy-chicken"
+    "pizza-slices crispy-chicken"
+    "pizza-slices crispy-chicken"
+    "pizza-slices crispy-chicken"
+    "pizza-slices kofta"
+    "pizza-slices kofta"
+    "pizza-slices kofta"
+    "omlate kofta"
+    "omlate kofta"
+    "omlate kofta"
+    "omlate ."
+    "omlate ."
+    "omlate .";
+}
+.gallery .photos picture {
+width: 100%;
+}
+
+
+  .footer .container {
+    display: flex;
+    flex-direction: row; /* ← كان column */
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between; /* ← توزيع العناصر */
+  }
+
+  .footer .main {
+    order: -2;
+    width: 48%; /* أو أي عرض مناسب */
+  }
+
+  .footer .footer-contact {
+    order: -1;
+    width: 48%; /* ← نفس العرض عشان يكونوا جنب بعض */
+  }
+
+  .footer .subscribe {
+    order: 3;
+    width: 100%;
+  }
+
+  .footer .links {
+    order: 4;
+    width: 100%;
+  }
+
+
+}
+
+@media screen and (min-width: 992px) {
+  .container {
+    width: 75%;
+  }
+
+  .home .container {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .home .image {
+    width: 40%;
+  }
+
+  .home .content {
+    width: 50%;
+    text-align: start;
+  }
+
+  .chefs .item-row .item {
+    width: 32.3%;
+
+  }
+.contact-us .contact-us-container{
+  flex-wrap: wrap;
+}
+.contact-us .contact-us-container .box{
+  width: 48%;
+}
+.contact-us form .row{
+ flex-wrap: nowrap;
+}
+.contact-us form .row input{
+  width: 50%;
+}
+}
+
+
+@media screen and (min-width: 1200px) {
+  .navbar .icons i.fa-bars {
+    display: none;
+  }
+
+  ul.pc-menu {
+    display: flex;
+  }
+
+  .container {
+    width: 70%;
+  }
+.gallery .photos {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  grid-template-rows: repeat(16, 1fr);
+  grid-template-areas:
+    "pizza beef burger"
+    "pizza beef burger"
+    "pizza beef burger"
+    "pizza beef burger"
+    "pizza-slices beef crispy-chicken"
+    "pizza-slices beef crispy-chicken"
+    "pizza-slices beef crispy-chicken"
+    "pizza-slices beef crispy-chicken"
+    "pizza-slices beef kofta"
+    "pizza-slices beef kofta"
+    "pizza-slices omlate kofta"
+    "pizza-slices omlate kofta"
+    "pizza-slices omlate kofta"
+    ". omlate kofta"
+    ". omlate ."
+    ". omlate .";
+}
+.gallery .photos picture {
+width: 100%;
+}
+.gallery .photos picture img {
+   width: 100%;
+  object-fit: cover; 
+  display: block;
+}
+  .footer .container {
+    display: flex;
+    flex-direction: row; /* ← كان column */
+    flex-wrap: nowrap;
+    gap: 15px 30px;
+  }
+
+  .footer .main {
+    order: -2;
+    width: 24%; /* أو أي عرض مناسب */
+  }
+
+  .footer .footer-contact {
+    order: 1;
+    width: 24%; /* ← نفس العرض عشان يكونوا جنب بعض */
+  }
+
+  .footer .subscribe {
+    order: -1;
+    width: 50%;
+  }
+
+.footer .subscribe div{
+  display: flex;
+justify-content: space-between;
+}
+.footer .subscribe input{
+     --border-radius: 0;
+    --padding: 0.625rem;
+    min-width: 6.875rem
+}
+.footer .subscribe  button{
+width: 20%;
+  text-align: center;
+  margin-left: 15px;
+}
+
+}
